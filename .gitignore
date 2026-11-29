@@ -1,0 +1,5 @@
+__pycache__/
+.vscode/
+history.jsonl
+last_response_id.txt
+memory.json
